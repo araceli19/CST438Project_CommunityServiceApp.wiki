@@ -33,11 +33,8 @@
   ## Application: 
     * Google forms will be used for community service providers to apply for posting community service opportunities. 
   ## System overview:
-    - JQuery
-    - User		      - Webclient
-   
-
- ## Midpoint Milestone Goals (10/27)
+    
+## Midpoint Milestone Goals (10/27)
   1. Have tested what it’s done of our app using Elastic Beanstalk on AWS
   2. Database tables will be designed and tested. 
   3. Student Search using the database.
