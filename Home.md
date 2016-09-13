@@ -1,4 +1,4 @@
-#Project Proposal
+## Project Proposal
 ### Team: Araceli Gopar, Noemi Cuin, Lesly Garcia, Kevin Brock
 ## CST 438
 ## Git Repository 
@@ -34,6 +34,7 @@
   ## Application: 
     * Google forms will be used for community service providers to apply for posting community service opportunities. 
   ## System overview:
+![](https://drive.google.com/file/d/0B_0ymOpLZFbZeUVlQnZTZjB6X1k/view?usp=sharing)
     
 ## Midpoint Milestone Goals (10/27)
   1. Have tested what it’s done of our app using Elastic Beanstalk on AWS
