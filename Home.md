@@ -33,7 +33,7 @@
     * Google email login will be used for users to login and DynamoDB will be used to store user emails.
   ## Application: 
     * Google forms will be used for community service providers to apply for posting community service opportunities. 
-  ## System overview:
+  # ## System overview:
 
     ![System Overview Image](CST438Project_CommunityServiceApp/SystemOverview.png)
 
