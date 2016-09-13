@@ -21,7 +21,8 @@
   * Community service providers and students will be able to message each other. 
 # Technologies used: 
   ## AWS with Elastic Beanstalk : 
-    * The application will be hosted in Amazon through Amazon web service. Beanstalk will be used for application health maintenance. 
+    * The application will be hosted in Amazon through Amazon web service.
+    * Beanstalk will be used for application health maintenance. 
   ## Database: 
     * DynamoDB database to keep track of user information. 
   ## Search: 
