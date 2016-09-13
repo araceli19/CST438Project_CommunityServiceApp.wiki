@@ -34,7 +34,9 @@
   ## Application: 
     * Google forms will be used for community service providers to apply for posting community service opportunities. 
   ## System overview:
+
     ![System Overview Image](CST438Project_CommunityServiceApp/SystemOverview.png)
+
 ## Midpoint Milestone Goals (10/27)
   1. Have tested what it’s done of our app using Elastic Beanstalk on AWS
   2. Database tables will be designed and tested. 
