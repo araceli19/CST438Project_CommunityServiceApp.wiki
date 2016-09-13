@@ -30,7 +30,7 @@
   ## Web client: 
     * HTML, CSS, JavaScript, SQL, PHP, and jQuery will be used for the frontend of our application. 
   ## User Login: 
-    * Google email login will be used for users to login and DynamoDB will be used to store user emails. 
+    * Google email login will be used for users to login and DynamoDB will be used to store user emails.
   ## Application: 
     * Google forms will be used for community service providers to apply for posting community service opportunities. 
   ## System overview:
