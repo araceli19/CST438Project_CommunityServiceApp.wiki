@@ -33,8 +33,8 @@
   ##Application: 
     *Google forms will be used for community service providers to apply for posting community service opportunities. 
   ##System overview:
-    JQuery
-    User		      Webclient
+    - JQuery
+    - User		      - Webclient
    
 
  ##Midpoint Milestone Goals (10/27)
