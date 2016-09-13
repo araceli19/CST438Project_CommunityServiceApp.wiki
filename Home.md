@@ -17,7 +17,7 @@
   * Students will be able to search and apply for community service opportunities and track the amount of community hours they have.
   * Community Service providers will be able to see the student application and approve them for community service. Likewise, they will post new volunteer opportunities.
   * Administrators will approve and check each community service provider as well as the type of community service. They will also update the number of community service hours that the student has done. 
-## Messaging Tool: 
+# Messaging Tool: 
   * Community service providers and students will be able to message each other. 
 # Technologies used: 
   ## AWS with Elastic Beanstalk : 
