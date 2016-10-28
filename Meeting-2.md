@@ -1,4 +1,4 @@
-## Some mini-milestones were met.
+### Some mini-milestones were met.
 - Araceli & Lesly Completed the DB.
 - Noemi completed the Home page and contact us page layout.
 
