@@ -1,5 +1,5 @@
 ### Database:
-Community_Service_Finder
+- Community_Service_Finder
 ### Tables:
 - Available_Services
 - Pending_Post
