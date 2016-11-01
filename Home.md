@@ -5,3 +5,6 @@ Welcome to the CST438Project_CommunityServiceApp wiki!
 
 ### Pivotal Tracker
 * https://www.pivotaltracker.com/n/projects/1864245
+
+### CircleCI
+* https://circleci.com/gh/araceli19/CST438Project_CommunityServiceApp
