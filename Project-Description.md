@@ -42,9 +42,8 @@
   2. Database tables will be designed and tested. 
   3. Student Search using the database.
   4. User login using Google email login. 
-  5. Community service providers will be able to apply using google forms. 
-  6. Administrators will be able to approve community service providers for posting community service        opportunities. 
-  7. The three pages will have basic functionality with login. 
+  5. Administrators will be able to approve community service providers for posting community service        opportunities. 
+  6. The three pages will have basic functionality with login. 
 
 ## Final Goals (12/1)
   1. Added full implementation to all pages. 
