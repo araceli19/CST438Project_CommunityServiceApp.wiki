@@ -2,6 +2,7 @@
 * Google Login has been established.
 * Everyone has SQL set up on their end.
 * Databases are updated with data and with a new table, 'Categories'.
+* Site administrator is able to add or delete categories.
 * Profiles for Volunteers and Organizations are created.
 * Run through of presentation
 
