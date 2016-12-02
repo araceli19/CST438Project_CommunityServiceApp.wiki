@@ -6,7 +6,7 @@ Welcome to the CST438Project_CommunityServiceApp wiki!
 ### Pivotal Tracker
 * https://www.pivotaltracker.com/n/projects/1864245
 
-### AWS Elastickbeanstack
+### AWS Elastic Beanstalk
 * http://sample-env.8fm6rg3smv.us-west-2.elasticbeanstalk.com/
 
 ### CircleCI
