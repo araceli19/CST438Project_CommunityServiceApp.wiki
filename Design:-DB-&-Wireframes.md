@@ -1,5 +1,6 @@
-### Database:
+### Database Design:
 Community_Service_Finder
+![DBD]()
 ### Tables:
 - Available_Services
 - Pending_Post
