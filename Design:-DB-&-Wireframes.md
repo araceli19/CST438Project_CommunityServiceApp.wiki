@@ -19,14 +19,10 @@ Homepage
 ![W2](https://github.com/araceli19/CST438Project_CommunityServiceApp/blob/master/Wireframes/home_page.png)
 Service/Search
 ![W3](https://github.com/araceli19/CST438Project_CommunityServiceApp/blob/master/Wireframes/services_page.png)
-About/Contact
-![W4](https://github.com/araceli19/CST438Project_CommunityServiceApp/blob/master/Wireframes/AboutUs.pdf)
 Profile
 ![W5](https://github.com/araceli19/CST438Project_CommunityServiceApp/blob/master/Wireframes/MyProfile.png)
 Operator - Add/Remove Operators
 ![W6] (https://github.com/araceli19/CST438Project_CommunityServiceApp/blob/master/Wireframes/addRemoveWebsiteOperators.png)
-Operator - Manage Categories
-![W7](https://github.com/araceli19/CST438Project_CommunityServiceApp/blob/master/Wireframes/ManageCategories.pdf)
 Organization - Add Opportunity
 ![W8](https://github.com/araceli19/CST438Project_CommunityServiceApp/blob/master/Wireframes/Wireframe-AddOpportunity.png)
 Organization - Review Applicant
