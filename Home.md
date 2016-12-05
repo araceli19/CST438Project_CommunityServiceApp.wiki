@@ -21,5 +21,4 @@ Welcome to the CST438Project_CommunityServiceApp wiki!
 * http://csumbse.net/D125
 * http://csumbse.net/D166
 
-### Project Demo Presentation:
-* https://docs.google.com/presentation/d/1A7I1EGnJ-DaS1kbNyorVwuryIdsg-QeDRmKyAQYLkn4/edit?usp=sharing
+### [Final Project Presentation](goo.gl/5IJf37):
