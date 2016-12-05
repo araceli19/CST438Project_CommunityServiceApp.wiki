@@ -1,6 +1,7 @@
 ### Database Design:
 Community_Service_Finder
-![DBD]()
+
+![DBD](https://github.com/araceli19/CST438Project_CommunityServiceApp/blob/master/NoteImages/DatabaseDesign.jpg)
 ### Tables:
 - Available_Services
 - Pending_Post
