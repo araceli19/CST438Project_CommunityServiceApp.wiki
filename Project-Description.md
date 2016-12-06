@@ -47,6 +47,5 @@
 
 ## Final Goals (12/1)
   1. Added full implementation to all pages. 
-  2. Include additional functionality such as Facebook friend connections to see where others are volunteering.
-  3. Add Google Maps functionality to plot the locations of volunteering opportunities.
+  2. Add Google Maps functionality to plot the locations of volunteering opportunities.
 
