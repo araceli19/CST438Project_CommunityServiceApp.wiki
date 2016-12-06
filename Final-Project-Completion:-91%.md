@@ -6,7 +6,7 @@
 * Students are able to search for community service opportunities: 100%
     <p>-Students are able to access the available community service options that are within the database.</p>
 * Database tables are designed and running on AWS: 100%
-    <p>-9 tables are filled and functioning on AWS so that the website has access to the student users, the organizations, the opportunities, the postings, and others.</p>
+    <p>-9 tables are filled and functioning on AWS so that the website has access to the student users, the organizations, the opportunities, the postings, and others. Databases and web app are deployed and running on AWS.</p>
 * At least 3 pages have basic functionality with login: 100%
     <p>-These pages include: the student profile page, the organization profile page, as well as the option to view available community service opportunities.</p>
 * Add Google Maps functionality to plot the locations of volunteering opportunities: 20%
