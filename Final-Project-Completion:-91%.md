@@ -13,7 +13,7 @@
     <p>-when adding a new posting, a location would be provided as well as it being displayed on a live map. There would also be a larger map displaying all the available opportunities in an area. Unfortunately it did not get fully implemented. </p>
 
 **Bonus Features**
-* Both Volunteers and Organizations are able to view and edit their own profiles: 100%
-    <p>-Since the website is centered around a user login, each user also has the option to edit their own profiles to create an account that is unique to them.</p>
+* Both Volunteers and Organizations are able to view their profiles: 100%
+    <p>-Since the website is centered around a user login, each user also has the option to view their information.</p>
 * Website administrator is able to add or delete categories: 100%
     <p>-In the case of different categories becoming available, the website administrator has the option to add a new category or delete one that isn't in use as to avoid unnecessary contents in the database.</p>
