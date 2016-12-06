@@ -16,10 +16,10 @@ Welcome to the CST438Project_CommunityServiceApp wiki!
 * CST438Project_CommunityServiceApp/tests/
 
 ###Phabricator Code Reviews:
-* http://csumbse.net/D167
-* http://csumbse.net/D127
 * http://csumbse.net/D125
 * http://csumbse.net/D166
+* http://csumbse.net/D650
+* http://csumbse.net/D665
 
 ###Final Project Presentation:
 * goo.gl/5IJf37
