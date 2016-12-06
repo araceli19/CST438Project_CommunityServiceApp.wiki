@@ -10,7 +10,7 @@
 * At least 3 pages have basic functionality with login: 100%
     <p>-These pages include: the student profile page, the organization profile page, as well as the option to view available community service opportunities.</p>
 * Add Google Maps functionality to plot the locations of volunteering opportunities: 20%
-    <p>-when adding a new posting, a location would be provided as well as it being displayed on a live map. There would also be a larger map displaying all the available opportunities in an area.</p>
+    <p>-when adding a new posting, a location would be provided as well as it being displayed on a live map. There would also be a larger map displaying all the available opportunities in an area. Unfortunately it did not get fully implemented. </p>
 
 **Bonus Features**
 * Both Volunteers and Organizations are able to view and edit their own profiles: 100%
